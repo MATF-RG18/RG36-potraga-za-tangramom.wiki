@@ -1,2 +1,3 @@
 U krajnjoj verziji popravljeni su nedostaci predhodnih, dorađene neke stvari koje nisu bas radile najbolje.
 I sastavljeni devoli u krajnju veryiju tako da rade. Makefile ne radi baš najbolje, pa sam program pokretala iz terminala sa gcc -o konacno konacno.c slike.c -lGL -lGLU -lglut -lm -Wall -Wextra.
+Fajlovi nisu u folderima, jer nije postojala mogućnost da ih tako okačim, ali u komentarima se vidi nedelja kojij pripadaju
