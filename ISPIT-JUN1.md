@@ -1,0 +1,1 @@
+Postavljena nova dorađena verzija. Dorade pisu u README. 
