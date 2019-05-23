@@ -1,1 +1,1 @@
-Postavljena nova dorađena verzija. Dorade pisu u README. 
+Postavljena nova dorađena verzija. Dorade pisu u README. Fajlovi obeleženi napomenom JUN1
